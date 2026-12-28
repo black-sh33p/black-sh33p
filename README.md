@@ -15,6 +15,6 @@ $$\color{ffe4f0}\text{ִֶ(⌁° ‸ °⌁)}$$
 
 [awesome atabook](https://countingsheep.atabook.org)
 
-$$\color{fec6df}\text{ִֶmy as a sheep ↓↓↓}$$
+$$\color{fec6df}\text{ִֶme as a sheep ↓↓↓}$$
 
 <img width="360" alt="E1B7ACDF-19F7-4A35-9C7F-594E15B52937" src="https://files.catbox.moe/k22hs3.png" />
